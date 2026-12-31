@@ -1,0 +1,33 @@
+"period","published_female","winner","rows"
+"2000","FALSE","both",10
+"2004","FALSE","both",0
+"2008","FALSE","both",3
+"2012","FALSE","both",1
+"2000","TRUE","both",0
+"2004","TRUE","both",0
+"2008","TRUE","both",5
+"2012","TRUE","both",2
+"2000","FALSE","female",274
+"2004","FALSE","female",159
+"2008","FALSE","female",170
+"2012","FALSE","female",179
+"2000","TRUE","female",0
+"2004","TRUE","female",217
+"2008","TRUE","female",309
+"2012","TRUE","female",380
+"2000","FALSE","male",4825
+"2004","FALSE","male",4681
+"2008","FALSE","male",4594
+"2012","FALSE","male",4184
+"2000","TRUE","male",0
+"2004","TRUE","male",0
+"2008","TRUE","male",8
+"2012","TRUE","male",13
+"2000","FALSE","no match",69119
+"2004","FALSE","no match",72087
+"2008","FALSE","no match",75649
+"2012","FALSE","no match",79923
+"2000","TRUE","no match",0
+"2004","TRUE","no match",3135
+"2008","TRUE","no match",4986
+"2012","TRUE","no match",6610
