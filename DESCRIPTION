@@ -1,0 +1,12 @@
+Package: mayorsPartyBuilding
+Type: Project
+Title: Replicate Recruitment Comparisons in Brazilian Municipalities
+Version: 0.0.1
+Imports:
+    lfe,
+    plotrix,
+    rdd,
+    rdrobust,
+    renv,
+    rstudioapi,
+    stargazer

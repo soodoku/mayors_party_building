@@ -1,0 +1,9 @@
+table,first,second,first_minus_second,min_half,max_half
+C.1,"Recruitment Rate, Female Mayors","Recruitment Rate, Male Mayors",-0.082,0.270,2.490
+C.1,"Gender Gap, Female Mayors","Gender Gap, Male Mayors",-0.657,0.060,1.100
+C.2,"All Members, Female Mayors","All Members, Male Mayors",-0.069,0.010,0.090
+C.2,"Female Members, Female Mayors","Female Members, Male Mayors",-0.014,0.005,0.065
+C.2,"Male Members, Female Mayors","Male Members, Male Mayors",-0.069,0.000,0.090
+C.3,"Nominated to Higher, Female Mayors","Nominated to Higher, Male Mayors",0.149,0.005,0.165
+C.4,"Female Mayors, Low Female Membership","Female Mayors, High Female Membership",0.155,0.050,0.230
+C.5,"Female Mayors, Low Female Membership","Female Mayors, High Female Membership",-0.708,0.015,1.695
