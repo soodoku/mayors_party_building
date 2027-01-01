@@ -1,0 +1,7 @@
+"sample","restriction","n","municipalities","positive","ties","share_positive","mean_gap"
+"female_candidate_party","observed",3445,2136,2180,477,0.632801161103048,0.787839482736578
+"female_candidate_party","positive_recruitment",2968,1916,2180,0,0.734501347708895,0.914456542462099
+"appendix_j","observed",55416,5364,36921,9144,0.666251624079688,1.35180724247732
+"appendix_j","positive_recruitment",46276,5355,36921,4,0.797843374535396,1.61880348666962
+"all_parties","observed",785715,5663,239452,467326,0.304756813857442,0.30402380643041
+"all_parties","positive_recruitment",318422,5571,239452,33,0.751995779186111,0.750187063297839
